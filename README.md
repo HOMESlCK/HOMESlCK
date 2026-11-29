@@ -1,4 +1,4 @@
-  　<p align="center">![](https://komarev.com/ghpvc/?username=KAITO-V1&label=(ˊ͈+꒳+ˋ͈)&color=000000)</p>
+  　<p align="center">![](https://komarev.com/ghpvc/?username=KAITO-V1&label=✙&color=000000)</p>
 
 <p align="center">
   <a href="https://github.com/kittinan/spotify-github-profile">
